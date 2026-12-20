@@ -31,4 +31,4 @@ The Bill Payment Reminder System is a web-based application developed using PHP 
 5. Open `http://localhost/Bill_payment_reminder/` in your browser.
 
 ## Author
-BCA Graduate | 2026
+AMIRODDIN JAGIRDAR BCA Graduate 2026
